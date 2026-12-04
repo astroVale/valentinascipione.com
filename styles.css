@@ -89,7 +89,7 @@ section.wrap { padding: 56px 20px; }
 .story img {
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: top;
   border-radius: 20px;
